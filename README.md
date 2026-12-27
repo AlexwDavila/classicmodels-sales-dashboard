@@ -79,16 +79,16 @@ considerando el redondeo de las visualizaciones.
 
 ### Dashboard general
 
-![Dashboard general](Capturas/01_Dashboard_General.png)
+![Dashboard general](Capturas/01_dashboard_general.jpg)
 
 ### Dashboard filtrado
 
-![Dashboard filtrado](Capturas/02_Dashboard_Filtrado.png)
+![Dashboard filtrado](Capturas/02_dashboard_Filtrado.jpg)
 
 ### Modelo dimensional
 
-![Modelo en estrella](Capturas/03_Modelo_Estrella.png)
+![Modelo en estrella](Capturas/03_modelo_estrella.jpg)
 
 ### Validación SQL
 
-![Validación SQL](Capturas/04_Validacion_SQL.png)
+![Validación SQL](Capturas/04_validacion_sql.jpg)
